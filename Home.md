@@ -1,4 +1,5 @@
 Welcome to the pythran wiki!
 
 # Coding standard
-* [[coding style]]
+* [[Coding style|coding style]]
+* [[Convention]]
